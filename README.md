@@ -23,12 +23,7 @@ It leverages a **multi-agent architecture** where specialized AI agents collabor
 ## 🎥 Demo  
 
 👉 Watch the system in action:  
-*(Add your video link here after uploading — Google Drive / Loom / YouTube)*  
-
-Example:
-```
-https://your-demo-link.com
-```
+https://your-demo-link.com](https://drive.google.com/file/d/1VN9V_a4jZRnCkP0hslFpZUUy5RkFD7aY/view?usp=drive_link)
 
 ---
 

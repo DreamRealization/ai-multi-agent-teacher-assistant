@@ -1,7 +1,7 @@
 
 # 🚀 AI-Powered Multi-Agent Teacher Assistant System  
 ### ShikshaAI | Gemini | Firestore | MCP Integration  
-🚀 Multi-Agent AI system for teachers using Gemini + Firestore | Assignments | Tasks | Lesson Generation | Real-world data
+🚀 Multi-Agent AI system for teachers using Gemini + Firestore
 
 ---
 
